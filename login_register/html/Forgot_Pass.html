@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/Forgot_Pass.css"> 
+    <title>Forgot Password</title>
+</head>
+<body>
+
+    <div class="forgot-password-container">
+        <h2>Forgot Password</h2>
+        <p>Please enter your email address below to receive a password reset link.</p>
+        <form action="../php/Forgot_Password.php" method="POST">
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+            
+            <input type="submit" value="Send Reset Link">
+        </form>
+
+        <a href="../html/Sign_In.html">Back to Login</a>
+    </div>
+
+</body>
+</html>

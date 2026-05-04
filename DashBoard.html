@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="user/css/DashBoard.css">
+    <title>Dashboard</title>
+</head>
+<body>
+    <header>
+        <script>
+            function searchBooks(event) {
+                event.preventDefault();
+                const searchTerm = document.getElementById('search').value;
+            
+                const iframe = document.getElementById('book-frame');
+                iframe.src = 'user/php/fetch_books.php?search=' + encodeURIComponent(searchTerm);
+            }            
+        </script>
+        <div class="logo"></div>
+        <form class="search-form" method="GET" action="#" onsubmit="searchBooks(event)">
+            <input type="text" name="search" id="search" placeholder="Search a book" aria-label="Search Books">
+        </form>
+        <nav>
+            <ul>
+                <li>
+                    <a href="">
+                        <img src="user/images/home.png" alt="Home" />
+                        <span>Home</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="login_register/html/Sign_In.html">
+                        <img src="user/images/next.png" alt="Log in" />
+                        <span>Log in</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="login_register/html/Registration_Form.html">
+                        <img src="user/images/add-user.png" alt="Register" />
+                        <span>Register</span>
+                    </a>
+                </li> 
+            </ul>
+        </nav>        
+    </header>
+
+    <script>
+        function loadCategory(category) {
+            const iframe = document.getElementById('book-frame');
+            iframe.src = `user/php/fetch_books.php?category=${encodeURIComponent(category)}`;
+        }
+                
+    </script>
+    <main>
+        <aside class="sidebar">
+            <h2>Genre</h2>
+            <ul>
+                <li><a href="#" onclick="loadCategory('Education')">Educational</a></li>
+                <li><a href="#" onclick="loadCategory('Fiction')">Fiction</a></li>
+                <li><a href="#" onclick="loadCategory('Romance')">Romance</a></li>
+                <li><a href="#" onclick="loadCategory('History')">History</a></li>
+                <li><a href="#" onclick="loadCategory('Recipe')">Recipe</a></li>
+                <li><a href="#" onclick="loadCategory('Technology')">Technology</a></li>
+                <li><a href="#" onclick="loadCategory('Science')">Science</a></li>
+                <li><a href="#" onclick="loadCategory('Adventure')">Adventure</a></li>
+            </ul>
+        </aside>
+        
+        <section class="content">
+            <iframe class="book-grid" id="book-frame" src="user/php/fetch_books.php"></iframe>
+        </section>
+    </main>
+</body>
+</html>

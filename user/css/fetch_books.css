@@ -1,0 +1,83 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    background-color: #0B2545;
+    color: #EEF4ED;
+}
+
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 26px; 
+    padding-right: 52px;
+    padding-top: 34px;
+    padding-left: 52px;
+}
+
+.book-card {
+    background-color: #13315C;
+    border-radius: 12px;
+    position: relative;
+    overflow: hidden; 
+    height: 350px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s;
+}
+
+.book-card:hover {
+    transform: translateY(-5px); 
+}
+
+.book-cover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 15px;
+    background:rgba(98, 96, 96, 0);
+    z-index: 2;
+    color: #EEF4ED;
+    text-align: left;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.description {
+    margin: 10px 0 0;
+    color: #ffffff;
+    z-index: 3;
+}
+
+.button {
+    display: inline-block; 
+    background-color: #134074;
+    color: #EEF4ED;
+    padding: 10px 15px;
+    border-radius: 6px;
+    text-decoration: none; 
+    transition: background-color 0.3s, transform 0.3s;
+
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    z-index: 4;
+}
+
+.button:hover {
+    background-color: #8DA9C4; 
+    color: #0B2545; 
+    transform: scale(1.05);
+}

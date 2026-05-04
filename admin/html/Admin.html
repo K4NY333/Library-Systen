@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/Admin.css">
+    <title>Admin</title>
+</head>
+<body>
+    <div class="sidebar">
+        <nav>
+            <ul>
+                <li><a href="#" onclick="loadPage('../php/book_dsply.php')">Add Book</a></li>
+                <li><a href="#" onclick="loadPage('../html/add_admin.html')">New Admin</a></li>
+                <li><a href="#" onclick="loadPage('../php/tracking_management.php')">Tracking Management</a></li>
+                <li><a href="../php/admin_logout.php">Logout</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="main-content">
+        <iframe id="navigation" src=""></iframe>
+    </div>    
+
+    <script>
+        function loadPage(pageUrl) {
+            document.getElementById('navigation').src = pageUrl;
+        }
+    </script>
+</body>
+</html>

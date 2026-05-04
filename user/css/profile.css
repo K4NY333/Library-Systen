@@ -1,0 +1,168 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #134074;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+}
+
+.profile-container {
+    width: 300px;   
+    padding: 20px;
+    background-color: #0B2545   ;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.profile-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.profile-picture {
+    width: 200px;
+    height: 200px; 
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #4b6cb7;
+    cursor: pointer;
+}
+
+.edit-input {
+    display: none;
+    margin-left: 10px;
+}
+
+#edit-button {
+    padding: 2px 2px; 
+    
+    font-size: 10px;
+    border: none; 
+    border-radius: 5px; 
+    background-color: #28a745; 
+    color: white; 
+    cursor: pointer; 
+    transition: background-color 0.3s, transform 0.2s; 
+    margin-top: 10px; 
+}
+
+#edit-button:hover {
+    background-color: #218838;
+    transform: scale(1.05);
+}
+
+#username-input {
+    width: 82%; 
+    padding: 10px 15px;
+    font-size: 16px; 
+    border: 1px solid #ccc; 
+    border-radius: 5px; 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); 
+    transition: border-color 0.3s, box-shadow 0.3s; 
+    margin-top: 10px; 
+    outline: none; 
+}
+
+#username-input:focus {
+    border-color: #4b6cb7; 
+    box-shadow: 0 0 5px rgba(75, 108, 183, 0.5); 
+}
+
+#file-input {
+    display: none;
+}
+
+.settings-dropdown {
+    display: none;
+    position: fixed; 
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); 
+    background-color: white;
+    border: 1px solid #ccc;
+    z-index: 100;
+    padding: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    width: 200px;
+    text-align: center; 
+}
+
+.settings {
+    position: relative; 
+}
+
+.settings-dropdown {
+    display: none; 
+    position: absolute; 
+    top: 0; 
+    left: 50%;
+    transform: translate(-50%, -100%);
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+    width: 200px;
+    text-align: left;
+    padding: 10px 0;
+}
+
+
+.settings-dropdown a {
+    display: block;
+    padding: 10px 15px;
+    color: #333;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.settings-dropdown a:hover {
+    background-color: #f1f1f1;
+}
+
+
+#settings-button {
+    margin-top: 10px;
+    margin-left: 10px;
+    padding: 20px 50px;
+    background-color: #4b6cb7;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    font-size: 16px;
+}
+
+#settings-button:hover {
+    background-color: #13315C;
+    transform: scale(1.05);
+}
+
+
+
+#signout {
+    padding: 20px 50px;
+    background-color: #d9534f;
+    color: white; 
+    border: none; 
+    border-radius: 10px; 
+    cursor: pointer; 
+    transition: background-color 0.3s, transform 0.2s; 
+    font-size: 16px; 
+}
+
+#signout:hover {
+    background-color: #c9302c;
+    transform: scale(1.05);
+}
+
+#username-display { 
+    font-size: 50px;
+    color: #ffffff;
+    font-weight: bold;
+    text-align: center;
+}
+

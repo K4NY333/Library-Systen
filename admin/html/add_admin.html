@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/Admin_Creation.css">
+    <title>New Admin</title>
+</head>
+<body>
+  
+<div class="form-container">
+
+    <h1>New Admin</h1>
+
+    <form action="../php/add_admin.php" method="POST" id="registerForm">
+
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" required>
+          
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+          
+        <label for="confirmPassword">Confirm Password:</label>
+        <input type="password" id="confirmPassword" name="confirmPassword" required>
+
+        <label for="status">User Status:</label>
+        <select name="status" id="status" required>
+            <option value="Admin">Admin</option>
+            <option value="User">User</option>
+        </select>
+            
+        <button type="submit" class="submit-btn">Register</button>
+        <div id="errorMessage" class="error"></div>
+    </form>
+
+</div>
+
+<script src="../javascript/Admin_Cretion_Checker.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,189 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    background-color: #0B2545;
+    color: #ffffff;
+}
+
+.library-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    position: relative;
+}
+
+.library-nav {
+    background-color: #2A394D;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.library-nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.library-nav a {
+    color: #eef4ed;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.library-nav a:hover {
+    background-color: #8da9c4;
+    color: #0b2545;
+}
+
+.library-table-header {
+    color: #8da9c4;
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.library-book-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.library-book-card {
+    background-color: #13315c;
+    border-radius: 12px;
+    overflow: hidden;
+    height: 350px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s;
+}
+
+.library-book-card:hover {
+    transform: translateY(-5px);
+}
+
+.library-book-cover {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.library-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.library-book-card:hover .library-overlay {
+    opacity: 1;
+}
+
+.library-description {
+    margin-top: 10px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.library-button {
+    display: inline-block;
+    background-color: #134074;
+    color: #eef4ed;
+    padding: 10px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.library-button:hover {
+    background-color: #8da9c4;
+    color: #0b2545;
+}
+
+.remove-book-button {
+    background-color: #ff4d4d;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.remove-book-button:hover {
+    background-color: #ff3333;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .library-nav {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .library-nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .library-table-header {
+        font-size: 20px;
+    }
+
+    .library-book-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .library-book-card {
+        height: 300px;
+    }
+
+    .library-button,
+    .remove-book-button {
+        width: 100%;
+        text-align: center;
+        padding: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .library-content {
+        padding: 10px;
+    }
+
+    .library-nav a {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+
+    .library-table-header {
+        font-size: 18px;
+    }
+
+    .library-book-card {
+        height: 250px;
+    }
+
+    .library-button,
+    .remove-book-button {
+        padding: 8px;
+        font-size: 13px;
+    }
+}

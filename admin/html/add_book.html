@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/add_book.css">
+    <script src="../javascript/add_book_form_sub.js"></script>
+    <title>New Book</title>
+</head>
+<body>
+    <div class="book_adding_cont">
+        <h1>New Book</h1>
+        <form id="bookForm" onsubmit="submitForm(event)" enctype="multipart/form-data">
+            <label for="tittle">Book Title:</label>
+            <input type="text" id="tittle" name="tittle" placeholder="Enter the book title" required>
+
+            <label for="author">Book Author:</label>
+            <input type="text" id="author" name="author" placeholder="Enter the book author" required>
+
+            <label for="yrPublished">Year Published:</label>
+            <input type="date" name="yrPublished" id="yrPublished" required>
+
+            <label for="bkCategory">Book Category:</label>
+            <select name="bkCategory" id="bkCategory" required>
+                <option value="">Select Category</option>
+                <option value="Educational">Educational</option>
+                <option value="Fiction">Fiction</option>
+                <option value="Romance">Romance</option>
+                <option value="History">History</option>
+                <option value="Recipe">Recipe</option>
+                <option value="Technology">Technology</option>
+                <option value="Science">Science</option>
+                <option value="Adventure">Adventure</option>
+            </select>
+
+            <label for="description">Description:</label>
+            <textarea name="description" id="description" placeholder="Brief description of the book" rows="4" required></textarea>
+
+            <label for="link">Book Link:</label>
+            <input type="url" name="link" id="link" placeholder="Enter the book link" required>
+
+            <label for="image">Upload Book Image:</label>
+            <input type="file" name="image" id="image" accept="image/*" required>
+            
+            <button type="submit">Add to shelf</button>
+        </form>
+        <div id="errorMessage" style="color: red; margin-top: 10px;"></div>
+    </div>
+</body>
+</html>

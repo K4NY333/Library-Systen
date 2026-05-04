@@ -1,0 +1,104 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-image: url('../images/OL_LIB.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+form {
+    background-color: rgba(19, 64, 116, 0.8);
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+    padding: 30px;
+    width: 350px;
+    transition: transform 0.2s;
+}
+
+form:hover {
+    transform: translateY(-2px);
+}
+
+h2 {
+    text-align: center;
+    color: #8DA9C4;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 10px;
+    color: #EEF4ED;
+}
+
+input[type="email"],
+input[type="password"] {
+    outline: none;
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: 1px solid #8DA9C4;
+    border-radius: 6px;
+    box-sizing: border-box;
+    background-color: #EEF4ED;
+    color: #0B2545;
+    transition: border-color 0.3s;
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus {
+    border-color: #3d2005;
+}
+
+input[type="submit"] {
+    background-color: #8DA9C4;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 15px;
+    width: 100%;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+input[type="submit"]:hover {
+    background-color: #0B2545;
+    transform: scale(1.05);
+}
+
+a {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #8DA9C4;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #3d2005;
+}
+
+.forgot-password {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    color: #8DA9C4;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+    color: #0B2545;
+}
